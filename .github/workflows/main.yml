@@ -108,7 +108,9 @@ jobs:
           then
             run_name="$run_name ${{ matrix.shield }}"
           fi
-          run_name="$run_name ${{ replace(matrix.board, '/', '_')  }}"
+          RAW_BOARD="${{ matrix.board }}"
+          SAFE_BOARD="${RAW_BOARD//\//_}"
+          run_name="$run_name ${{SAFE_BOARD}}"
 
           hash_length=8
 
