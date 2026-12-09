@@ -109,7 +109,7 @@ jobs:
             run_name="$run_name ${{ matrix.shield }}"
           fi
           RAW_BOARD="${{ matrix.board }}"
-          SAFE_BOARD="${RAW_BOARD//\//_}"
+          SAFE_BOARD="$(printf '%s' "$RAW_BOARD" | tr '/' '_')"
           run_name="$run_name $SAFE_BOARD"
 
           hash_length=8
