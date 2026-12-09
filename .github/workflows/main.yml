@@ -110,7 +110,7 @@ jobs:
           fi
           RAW_BOARD="${{ matrix.board }}"
           SAFE_BOARD="${RAW_BOARD//\//_}"
-          run_name="$run_name ${{SAFE_BOARD}}"
+          run_name="$run_name $SAFE_BOARD"
 
           hash_length=8
 
