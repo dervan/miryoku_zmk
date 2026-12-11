@@ -24,6 +24,7 @@
 #define U_NU &none // available but not used
 
 #define U_TAPPING_TERM 150
+#define U_TAPPING_TERM_SLOW 250
 #define U_QUICK_TAP_TERM 90
 
 #include "miryoku_clipboard.h"
