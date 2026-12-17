@@ -155,36 +155,36 @@
   <rect x="670" y="204" width="54" height="54" rx="7" fill="url(#g29)" stroke="#555" stroke-width="1.5"/>
   <rect x="672" y="206" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
   <text x="697.0" y="235.33333333333334" text-anchor="middle" font-size="13" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">Z/Btn</text>
-  <rect x="170" y="274" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g30" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3d8a5a"/><stop offset="100%" stop-color="#2d7a4a"/></linearGradient></defs>
-  <rect x="168" y="271" width="54" height="54" rx="7" fill="url(#g30)" stroke="#555" stroke-width="1.5"/>
-  <rect x="170" y="273" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
-  <text x="195.0" y="302.3333333333333" text-anchor="middle" font-size="13" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">Esc/Med</text>
   <rect x="229" y="274" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g31" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3d8a5a"/><stop offset="100%" stop-color="#2d7a4a"/></linearGradient></defs>
-  <rect x="227" y="271" width="54" height="54" rx="7" fill="url(#g31)" stroke="#555" stroke-width="1.5"/>
+  <defs><linearGradient id="g30" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3d8a5a"/><stop offset="100%" stop-color="#2d7a4a"/></linearGradient></defs>
+  <rect x="227" y="271" width="54" height="54" rx="7" fill="url(#g30)" stroke="#555" stroke-width="1.5"/>
   <rect x="229" y="273" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
-  <text x="254.0" y="302.3333333333333" text-anchor="middle" font-size="13" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">Sp/Nav</text>
+  <text x="254.0" y="302.3333333333333" text-anchor="middle" font-size="13" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">Esc/Med</text>
   <rect x="288" y="274" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g32" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#4a6fa5"/><stop offset="100%" stop-color="#3a5a85"/></linearGradient></defs>
-  <rect x="286" y="271" width="54" height="54" rx="7" fill="url(#g32)" stroke="#555" stroke-width="1.5"/>
+  <defs><linearGradient id="g31" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3d8a5a"/><stop offset="100%" stop-color="#2d7a4a"/></linearGradient></defs>
+  <rect x="286" y="271" width="54" height="54" rx="7" fill="url(#g31)" stroke="#555" stroke-width="1.5"/>
   <rect x="288" y="273" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
-  <text x="313.0" y="302.3333333333333" text-anchor="middle" font-size="13" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">Tab/Ms</text>
+  <text x="313.0" y="302.3333333333333" text-anchor="middle" font-size="13" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">Sp/Nav</text>
   <rect x="347" y="274" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g33" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3d8a5a"/><stop offset="100%" stop-color="#2d7a4a"/></linearGradient></defs>
-  <rect x="345" y="271" width="54" height="54" rx="7" fill="url(#g33)" stroke="#555" stroke-width="1.5"/>
+  <defs><linearGradient id="g32" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#4a6fa5"/><stop offset="100%" stop-color="#3a5a85"/></linearGradient></defs>
+  <rect x="345" y="271" width="54" height="54" rx="7" fill="url(#g32)" stroke="#555" stroke-width="1.5"/>
   <rect x="347" y="273" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
-  <text x="372.0" y="302.3333333333333" text-anchor="middle" font-size="13" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">Ret/Sym</text>
+  <text x="372.0" y="302.3333333333333" text-anchor="middle" font-size="13" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">Tab/Ms</text>
   <rect x="436" y="274" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g34" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3d8a5a"/><stop offset="100%" stop-color="#2d7a4a"/></linearGradient></defs>
-  <rect x="434" y="271" width="54" height="54" rx="7" fill="url(#g34)" stroke="#555" stroke-width="1.5"/>
+  <defs><linearGradient id="g33" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3d8a5a"/><stop offset="100%" stop-color="#2d7a4a"/></linearGradient></defs>
+  <rect x="434" y="271" width="54" height="54" rx="7" fill="url(#g33)" stroke="#555" stroke-width="1.5"/>
   <rect x="436" y="273" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
-  <text x="461.0" y="302.3333333333333" text-anchor="middle" font-size="13" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">Bk/Num</text>
+  <text x="461.0" y="302.3333333333333" text-anchor="middle" font-size="13" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">Ret/Sym</text>
   <rect x="495" y="274" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g35" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3d8a5a"/><stop offset="100%" stop-color="#2d7a4a"/></linearGradient></defs>
-  <rect x="493" y="271" width="54" height="54" rx="7" fill="url(#g35)" stroke="#555" stroke-width="1.5"/>
+  <defs><linearGradient id="g34" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3d8a5a"/><stop offset="100%" stop-color="#2d7a4a"/></linearGradient></defs>
+  <rect x="493" y="271" width="54" height="54" rx="7" fill="url(#g34)" stroke="#555" stroke-width="1.5"/>
   <rect x="495" y="273" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
-  <text x="520.0" y="302.3333333333333" text-anchor="middle" font-size="13" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">Del/Fun</text>
+  <text x="520.0" y="302.3333333333333" text-anchor="middle" font-size="13" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">Bk/Num</text>
+  <rect x="554" y="274" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
+  <defs><linearGradient id="g35" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3d8a5a"/><stop offset="100%" stop-color="#2d7a4a"/></linearGradient></defs>
+  <rect x="552" y="271" width="54" height="54" rx="7" fill="url(#g35)" stroke="#555" stroke-width="1.5"/>
+  <rect x="554" y="273" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
+  <text x="579.0" y="302.3333333333333" text-anchor="middle" font-size="13" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">Del/Fun</text>
 <rect x="831" y="36" width="767" height="315" rx="10" fill="#383838" stroke="#0ea5e9" stroke-width="1.5" opacity="0.9"/>
 <text x="1214.5" y="58" text-anchor="middle" font-size="15" font-weight="700" fill="#0ea5e9">Extra</text>
   <rect x="904" y="73" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
@@ -337,36 +337,36 @@
   <rect x="1463" y="204" width="54" height="54" rx="7" fill="url(#g65)" stroke="#555" stroke-width="1.5"/>
   <rect x="1465" y="206" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
   <text x="1490.0" y="236.33333333333334" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">/</text>
-  <rect x="963" y="274" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g66" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3c3c3c"/><stop offset="100%" stop-color="#2c2c2c"/></linearGradient></defs>
-  <rect x="961" y="271" width="54" height="54" rx="7" fill="url(#g66)" stroke="#555" stroke-width="1.5"/>
-  <rect x="963" y="273" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
-  <text x="988.0" y="303.3333333333333" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">Esc</text>
   <rect x="1022" y="274" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g67" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3c3c3c"/><stop offset="100%" stop-color="#2c2c2c"/></linearGradient></defs>
-  <rect x="1020" y="271" width="54" height="54" rx="7" fill="url(#g67)" stroke="#555" stroke-width="1.5"/>
+  <defs><linearGradient id="g66" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3c3c3c"/><stop offset="100%" stop-color="#2c2c2c"/></linearGradient></defs>
+  <rect x="1020" y="271" width="54" height="54" rx="7" fill="url(#g66)" stroke="#555" stroke-width="1.5"/>
   <rect x="1022" y="273" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
-  <text x="1047.0" y="303.3333333333333" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">Sp</text>
+  <text x="1047.0" y="303.3333333333333" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">Esc</text>
   <rect x="1081" y="274" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g68" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3c3c3c"/><stop offset="100%" stop-color="#2c2c2c"/></linearGradient></defs>
-  <rect x="1079" y="271" width="54" height="54" rx="7" fill="url(#g68)" stroke="#555" stroke-width="1.5"/>
+  <defs><linearGradient id="g67" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3c3c3c"/><stop offset="100%" stop-color="#2c2c2c"/></linearGradient></defs>
+  <rect x="1079" y="271" width="54" height="54" rx="7" fill="url(#g67)" stroke="#555" stroke-width="1.5"/>
   <rect x="1081" y="273" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
-  <text x="1106.0" y="303.3333333333333" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">Tab</text>
+  <text x="1106.0" y="303.3333333333333" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">Sp</text>
   <rect x="1140" y="274" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g69" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3c3c3c"/><stop offset="100%" stop-color="#2c2c2c"/></linearGradient></defs>
-  <rect x="1138" y="271" width="54" height="54" rx="7" fill="url(#g69)" stroke="#555" stroke-width="1.5"/>
+  <defs><linearGradient id="g68" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3c3c3c"/><stop offset="100%" stop-color="#2c2c2c"/></linearGradient></defs>
+  <rect x="1138" y="271" width="54" height="54" rx="7" fill="url(#g68)" stroke="#555" stroke-width="1.5"/>
   <rect x="1140" y="273" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
-  <text x="1165.0" y="303.3333333333333" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">Ret</text>
+  <text x="1165.0" y="303.3333333333333" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">Tab</text>
   <rect x="1229" y="274" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g70" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3c3c3c"/><stop offset="100%" stop-color="#2c2c2c"/></linearGradient></defs>
-  <rect x="1227" y="271" width="54" height="54" rx="7" fill="url(#g70)" stroke="#555" stroke-width="1.5"/>
+  <defs><linearGradient id="g69" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3c3c3c"/><stop offset="100%" stop-color="#2c2c2c"/></linearGradient></defs>
+  <rect x="1227" y="271" width="54" height="54" rx="7" fill="url(#g69)" stroke="#555" stroke-width="1.5"/>
   <rect x="1229" y="273" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
-  <text x="1254.0" y="303.3333333333333" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">Bk</text>
+  <text x="1254.0" y="303.3333333333333" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">Ret</text>
   <rect x="1288" y="274" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g71" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3c3c3c"/><stop offset="100%" stop-color="#2c2c2c"/></linearGradient></defs>
-  <rect x="1286" y="271" width="54" height="54" rx="7" fill="url(#g71)" stroke="#555" stroke-width="1.5"/>
+  <defs><linearGradient id="g70" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3c3c3c"/><stop offset="100%" stop-color="#2c2c2c"/></linearGradient></defs>
+  <rect x="1286" y="271" width="54" height="54" rx="7" fill="url(#g70)" stroke="#555" stroke-width="1.5"/>
   <rect x="1288" y="273" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
-  <text x="1313.0" y="303.3333333333333" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">Del</text>
+  <text x="1313.0" y="303.3333333333333" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">Bk</text>
+  <rect x="1347" y="274" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
+  <defs><linearGradient id="g71" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3c3c3c"/><stop offset="100%" stop-color="#2c2c2c"/></linearGradient></defs>
+  <rect x="1345" y="271" width="54" height="54" rx="7" fill="url(#g71)" stroke="#555" stroke-width="1.5"/>
+  <rect x="1347" y="273" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
+  <text x="1372.0" y="303.3333333333333" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">Del</text>
 <rect x="1624" y="36" width="767" height="315" rx="10" fill="#383838" stroke="#0ea5e9" stroke-width="1.5" opacity="0.9"/>
 <text x="2007.5" y="58" text-anchor="middle" font-size="15" font-weight="700" fill="#0ea5e9">Tap</text>
   <rect x="1697" y="73" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
@@ -519,36 +519,36 @@
   <rect x="2256" y="204" width="54" height="54" rx="7" fill="url(#g101)" stroke="#555" stroke-width="1.5"/>
   <rect x="2258" y="206" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
   <text x="2283.0" y="236.33333333333334" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">/</text>
-  <rect x="1756" y="274" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g102" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3c3c3c"/><stop offset="100%" stop-color="#2c2c2c"/></linearGradient></defs>
-  <rect x="1754" y="271" width="54" height="54" rx="7" fill="url(#g102)" stroke="#555" stroke-width="1.5"/>
-  <rect x="1756" y="273" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
-  <text x="1781.0" y="303.3333333333333" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">Esc</text>
   <rect x="1815" y="274" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g103" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3c3c3c"/><stop offset="100%" stop-color="#2c2c2c"/></linearGradient></defs>
-  <rect x="1813" y="271" width="54" height="54" rx="7" fill="url(#g103)" stroke="#555" stroke-width="1.5"/>
+  <defs><linearGradient id="g102" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3c3c3c"/><stop offset="100%" stop-color="#2c2c2c"/></linearGradient></defs>
+  <rect x="1813" y="271" width="54" height="54" rx="7" fill="url(#g102)" stroke="#555" stroke-width="1.5"/>
   <rect x="1815" y="273" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
-  <text x="1840.0" y="303.3333333333333" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">Sp</text>
+  <text x="1840.0" y="303.3333333333333" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">Esc</text>
   <rect x="1874" y="274" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g104" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3c3c3c"/><stop offset="100%" stop-color="#2c2c2c"/></linearGradient></defs>
-  <rect x="1872" y="271" width="54" height="54" rx="7" fill="url(#g104)" stroke="#555" stroke-width="1.5"/>
+  <defs><linearGradient id="g103" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3c3c3c"/><stop offset="100%" stop-color="#2c2c2c"/></linearGradient></defs>
+  <rect x="1872" y="271" width="54" height="54" rx="7" fill="url(#g103)" stroke="#555" stroke-width="1.5"/>
   <rect x="1874" y="273" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
-  <text x="1899.0" y="303.3333333333333" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">Tab</text>
+  <text x="1899.0" y="303.3333333333333" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">Sp</text>
   <rect x="1933" y="274" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g105" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3c3c3c"/><stop offset="100%" stop-color="#2c2c2c"/></linearGradient></defs>
-  <rect x="1931" y="271" width="54" height="54" rx="7" fill="url(#g105)" stroke="#555" stroke-width="1.5"/>
+  <defs><linearGradient id="g104" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3c3c3c"/><stop offset="100%" stop-color="#2c2c2c"/></linearGradient></defs>
+  <rect x="1931" y="271" width="54" height="54" rx="7" fill="url(#g104)" stroke="#555" stroke-width="1.5"/>
   <rect x="1933" y="273" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
-  <text x="1958.0" y="303.3333333333333" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">Ret</text>
+  <text x="1958.0" y="303.3333333333333" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">Tab</text>
   <rect x="2022" y="274" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g106" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3c3c3c"/><stop offset="100%" stop-color="#2c2c2c"/></linearGradient></defs>
-  <rect x="2020" y="271" width="54" height="54" rx="7" fill="url(#g106)" stroke="#555" stroke-width="1.5"/>
+  <defs><linearGradient id="g105" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3c3c3c"/><stop offset="100%" stop-color="#2c2c2c"/></linearGradient></defs>
+  <rect x="2020" y="271" width="54" height="54" rx="7" fill="url(#g105)" stroke="#555" stroke-width="1.5"/>
   <rect x="2022" y="273" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
-  <text x="2047.0" y="303.3333333333333" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">Bk</text>
+  <text x="2047.0" y="303.3333333333333" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">Ret</text>
   <rect x="2081" y="274" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g107" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3c3c3c"/><stop offset="100%" stop-color="#2c2c2c"/></linearGradient></defs>
-  <rect x="2079" y="271" width="54" height="54" rx="7" fill="url(#g107)" stroke="#555" stroke-width="1.5"/>
+  <defs><linearGradient id="g106" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3c3c3c"/><stop offset="100%" stop-color="#2c2c2c"/></linearGradient></defs>
+  <rect x="2079" y="271" width="54" height="54" rx="7" fill="url(#g106)" stroke="#555" stroke-width="1.5"/>
   <rect x="2081" y="273" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
-  <text x="2106.0" y="303.3333333333333" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">Del</text>
+  <text x="2106.0" y="303.3333333333333" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">Bk</text>
+  <rect x="2140" y="274" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
+  <defs><linearGradient id="g107" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3c3c3c"/><stop offset="100%" stop-color="#2c2c2c"/></linearGradient></defs>
+  <rect x="2138" y="271" width="54" height="54" rx="7" fill="url(#g107)" stroke="#555" stroke-width="1.5"/>
+  <rect x="2140" y="273" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
+  <text x="2165.0" y="303.3333333333333" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">Del</text>
 <rect x="2417" y="36" width="767" height="315" rx="10" fill="#383838" stroke="#a78bfa" stroke-width="1.5" opacity="0.9"/>
 <text x="2800.5" y="58" text-anchor="middle" font-size="15" font-weight="700" fill="#a78bfa">Button</text>
   <rect x="2490" y="73" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
@@ -701,36 +701,36 @@
   <rect x="3049" y="204" width="54" height="54" rx="7" fill="url(#g137)" stroke="#555" stroke-width="1.5"/>
   <rect x="3051" y="206" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
   <text x="3076.0" y="236.33333333333334" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">Und</text>
-  <rect x="2549" y="274" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g138" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e08030"/><stop offset="100%" stop-color="#c06020"/></linearGradient></defs>
-  <rect x="2547" y="271" width="54" height="54" rx="7" fill="url(#g138)" stroke="#555" stroke-width="1.5"/>
-  <rect x="2549" y="273" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
-  <text x="2574.0" y="303.3333333333333" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">B3</text>
   <rect x="2608" y="274" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g139" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e08030"/><stop offset="100%" stop-color="#c06020"/></linearGradient></defs>
-  <rect x="2606" y="271" width="54" height="54" rx="7" fill="url(#g139)" stroke="#555" stroke-width="1.5"/>
+  <defs><linearGradient id="g138" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e08030"/><stop offset="100%" stop-color="#c06020"/></linearGradient></defs>
+  <rect x="2606" y="271" width="54" height="54" rx="7" fill="url(#g138)" stroke="#555" stroke-width="1.5"/>
   <rect x="2608" y="273" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
-  <text x="2633.0" y="303.3333333333333" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">B1</text>
+  <text x="2633.0" y="303.3333333333333" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">B3</text>
   <rect x="2667" y="274" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g140" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e08030"/><stop offset="100%" stop-color="#c06020"/></linearGradient></defs>
-  <rect x="2665" y="271" width="54" height="54" rx="7" fill="url(#g140)" stroke="#555" stroke-width="1.5"/>
+  <defs><linearGradient id="g139" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e08030"/><stop offset="100%" stop-color="#c06020"/></linearGradient></defs>
+  <rect x="2665" y="271" width="54" height="54" rx="7" fill="url(#g139)" stroke="#555" stroke-width="1.5"/>
   <rect x="2667" y="273" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
-  <text x="2692.0" y="303.3333333333333" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">B2</text>
+  <text x="2692.0" y="303.3333333333333" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">B1</text>
   <rect x="2726" y="274" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g141" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e08030"/><stop offset="100%" stop-color="#c06020"/></linearGradient></defs>
-  <rect x="2724" y="271" width="54" height="54" rx="7" fill="url(#g141)" stroke="#555" stroke-width="1.5"/>
+  <defs><linearGradient id="g140" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e08030"/><stop offset="100%" stop-color="#c06020"/></linearGradient></defs>
+  <rect x="2724" y="271" width="54" height="54" rx="7" fill="url(#g140)" stroke="#555" stroke-width="1.5"/>
   <rect x="2726" y="273" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
   <text x="2751.0" y="303.3333333333333" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">B2</text>
   <rect x="2815" y="274" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g142" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e08030"/><stop offset="100%" stop-color="#c06020"/></linearGradient></defs>
-  <rect x="2813" y="271" width="54" height="54" rx="7" fill="url(#g142)" stroke="#555" stroke-width="1.5"/>
+  <defs><linearGradient id="g141" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e08030"/><stop offset="100%" stop-color="#c06020"/></linearGradient></defs>
+  <rect x="2813" y="271" width="54" height="54" rx="7" fill="url(#g141)" stroke="#555" stroke-width="1.5"/>
   <rect x="2815" y="273" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
-  <text x="2840.0" y="303.3333333333333" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">B1</text>
+  <text x="2840.0" y="303.3333333333333" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">B2</text>
   <rect x="2874" y="274" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g143" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e08030"/><stop offset="100%" stop-color="#c06020"/></linearGradient></defs>
-  <rect x="2872" y="271" width="54" height="54" rx="7" fill="url(#g143)" stroke="#555" stroke-width="1.5"/>
+  <defs><linearGradient id="g142" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e08030"/><stop offset="100%" stop-color="#c06020"/></linearGradient></defs>
+  <rect x="2872" y="271" width="54" height="54" rx="7" fill="url(#g142)" stroke="#555" stroke-width="1.5"/>
   <rect x="2874" y="273" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
-  <text x="2899.0" y="303.3333333333333" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">B3</text>
+  <text x="2899.0" y="303.3333333333333" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">B1</text>
+  <rect x="2933" y="274" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
+  <defs><linearGradient id="g143" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e08030"/><stop offset="100%" stop-color="#c06020"/></linearGradient></defs>
+  <rect x="2931" y="271" width="54" height="54" rx="7" fill="url(#g143)" stroke="#555" stroke-width="1.5"/>
+  <rect x="2933" y="273" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
+  <text x="2958.0" y="303.3333333333333" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">B3</text>
 <rect x="3210" y="36" width="767" height="315" rx="10" fill="#383838" stroke="#22c55e" stroke-width="1.5" opacity="0.9"/>
 <text x="3593.5" y="58" text-anchor="middle" font-size="15" font-weight="700" fill="#22c55e">Nav</text>
   <rect x="3283" y="73" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
@@ -883,36 +883,36 @@
   <rect x="3842" y="204" width="54" height="54" rx="7" fill="url(#g173)" stroke="#555" stroke-width="1.5"/>
   <rect x="3844" y="206" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
   <text x="3869.0" y="236.33333333333334" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">End</text>
-  <rect x="3342" y="274" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g174" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#222"/><stop offset="100%" stop-color="#222"/></linearGradient></defs>
-  <rect x="3340" y="271" width="54" height="54" rx="7" fill="url(#g174)" stroke="#555" stroke-width="1.5"/>
-  <rect x="3342" y="273" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
-  <text x="3367.0" y="303.3333333333333" text-anchor="middle" font-size="16" fill="#555" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">·</text>
   <rect x="3401" y="274" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g175" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#222"/><stop offset="100%" stop-color="#222"/></linearGradient></defs>
-  <rect x="3399" y="271" width="54" height="54" rx="7" fill="url(#g175)" stroke="#555" stroke-width="1.5"/>
+  <defs><linearGradient id="g174" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#222"/><stop offset="100%" stop-color="#222"/></linearGradient></defs>
+  <rect x="3399" y="271" width="54" height="54" rx="7" fill="url(#g174)" stroke="#555" stroke-width="1.5"/>
   <rect x="3401" y="273" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
   <text x="3426.0" y="303.3333333333333" text-anchor="middle" font-size="16" fill="#555" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">·</text>
   <rect x="3460" y="274" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g176" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#222"/><stop offset="100%" stop-color="#222"/></linearGradient></defs>
-  <rect x="3458" y="271" width="54" height="54" rx="7" fill="url(#g176)" stroke="#555" stroke-width="1.5"/>
+  <defs><linearGradient id="g175" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#222"/><stop offset="100%" stop-color="#222"/></linearGradient></defs>
+  <rect x="3458" y="271" width="54" height="54" rx="7" fill="url(#g175)" stroke="#555" stroke-width="1.5"/>
   <rect x="3460" y="273" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
   <text x="3485.0" y="303.3333333333333" text-anchor="middle" font-size="16" fill="#555" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">·</text>
   <rect x="3519" y="274" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g177" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3c3c3c"/><stop offset="100%" stop-color="#2c2c2c"/></linearGradient></defs>
-  <rect x="3517" y="271" width="54" height="54" rx="7" fill="url(#g177)" stroke="#555" stroke-width="1.5"/>
+  <defs><linearGradient id="g176" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#222"/><stop offset="100%" stop-color="#222"/></linearGradient></defs>
+  <rect x="3517" y="271" width="54" height="54" rx="7" fill="url(#g176)" stroke="#555" stroke-width="1.5"/>
   <rect x="3519" y="273" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
-  <text x="3544.0" y="303.3333333333333" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">Ret</text>
+  <text x="3544.0" y="303.3333333333333" text-anchor="middle" font-size="16" fill="#555" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">·</text>
   <rect x="3608" y="274" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g178" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3c3c3c"/><stop offset="100%" stop-color="#2c2c2c"/></linearGradient></defs>
-  <rect x="3606" y="271" width="54" height="54" rx="7" fill="url(#g178)" stroke="#555" stroke-width="1.5"/>
+  <defs><linearGradient id="g177" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3c3c3c"/><stop offset="100%" stop-color="#2c2c2c"/></linearGradient></defs>
+  <rect x="3606" y="271" width="54" height="54" rx="7" fill="url(#g177)" stroke="#555" stroke-width="1.5"/>
   <rect x="3608" y="273" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
-  <text x="3633.0" y="303.3333333333333" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">Bk</text>
+  <text x="3633.0" y="303.3333333333333" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">Ret</text>
   <rect x="3667" y="274" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g179" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3c3c3c"/><stop offset="100%" stop-color="#2c2c2c"/></linearGradient></defs>
-  <rect x="3665" y="271" width="54" height="54" rx="7" fill="url(#g179)" stroke="#555" stroke-width="1.5"/>
+  <defs><linearGradient id="g178" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3c3c3c"/><stop offset="100%" stop-color="#2c2c2c"/></linearGradient></defs>
+  <rect x="3665" y="271" width="54" height="54" rx="7" fill="url(#g178)" stroke="#555" stroke-width="1.5"/>
   <rect x="3667" y="273" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
-  <text x="3692.0" y="303.3333333333333" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">Del</text>
+  <text x="3692.0" y="303.3333333333333" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">Bk</text>
+  <rect x="3726" y="274" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
+  <defs><linearGradient id="g179" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3c3c3c"/><stop offset="100%" stop-color="#2c2c2c"/></linearGradient></defs>
+  <rect x="3724" y="271" width="54" height="54" rx="7" fill="url(#g179)" stroke="#555" stroke-width="1.5"/>
+  <rect x="3726" y="273" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
+  <text x="3751.0" y="303.3333333333333" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">Del</text>
 <rect x="38" y="371" width="767" height="315" rx="10" fill="#383838" stroke="#f59e0b" stroke-width="1.5" opacity="0.9"/>
 <text x="421.5" y="393" text-anchor="middle" font-size="15" font-weight="700" fill="#f59e0b">Mouse</text>
   <rect x="111" y="408" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
@@ -1065,36 +1065,36 @@
   <rect x="670" y="539" width="54" height="54" rx="7" fill="url(#g209)" stroke="#555" stroke-width="1.5"/>
   <rect x="672" y="541" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
   <text x="697.0" y="571.3333333333334" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">W→</text>
-  <rect x="170" y="609" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g210" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#222"/><stop offset="100%" stop-color="#222"/></linearGradient></defs>
-  <rect x="168" y="606" width="54" height="54" rx="7" fill="url(#g210)" stroke="#555" stroke-width="1.5"/>
-  <rect x="170" y="608" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
-  <text x="195.0" y="638.3333333333334" text-anchor="middle" font-size="16" fill="#555" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">·</text>
   <rect x="229" y="609" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g211" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#222"/><stop offset="100%" stop-color="#222"/></linearGradient></defs>
-  <rect x="227" y="606" width="54" height="54" rx="7" fill="url(#g211)" stroke="#555" stroke-width="1.5"/>
+  <defs><linearGradient id="g210" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#222"/><stop offset="100%" stop-color="#222"/></linearGradient></defs>
+  <rect x="227" y="606" width="54" height="54" rx="7" fill="url(#g210)" stroke="#555" stroke-width="1.5"/>
   <rect x="229" y="608" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
   <text x="254.0" y="638.3333333333334" text-anchor="middle" font-size="16" fill="#555" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">·</text>
   <rect x="288" y="609" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g212" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#222"/><stop offset="100%" stop-color="#222"/></linearGradient></defs>
-  <rect x="286" y="606" width="54" height="54" rx="7" fill="url(#g212)" stroke="#555" stroke-width="1.5"/>
+  <defs><linearGradient id="g211" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#222"/><stop offset="100%" stop-color="#222"/></linearGradient></defs>
+  <rect x="286" y="606" width="54" height="54" rx="7" fill="url(#g211)" stroke="#555" stroke-width="1.5"/>
   <rect x="288" y="608" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
   <text x="313.0" y="638.3333333333334" text-anchor="middle" font-size="16" fill="#555" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">·</text>
   <rect x="347" y="609" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g213" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e08030"/><stop offset="100%" stop-color="#c06020"/></linearGradient></defs>
-  <rect x="345" y="606" width="54" height="54" rx="7" fill="url(#g213)" stroke="#555" stroke-width="1.5"/>
+  <defs><linearGradient id="g212" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#222"/><stop offset="100%" stop-color="#222"/></linearGradient></defs>
+  <rect x="345" y="606" width="54" height="54" rx="7" fill="url(#g212)" stroke="#555" stroke-width="1.5"/>
   <rect x="347" y="608" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
-  <text x="372.0" y="638.3333333333334" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">B2</text>
+  <text x="372.0" y="638.3333333333334" text-anchor="middle" font-size="16" fill="#555" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">·</text>
   <rect x="436" y="609" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g214" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e08030"/><stop offset="100%" stop-color="#c06020"/></linearGradient></defs>
-  <rect x="434" y="606" width="54" height="54" rx="7" fill="url(#g214)" stroke="#555" stroke-width="1.5"/>
+  <defs><linearGradient id="g213" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e08030"/><stop offset="100%" stop-color="#c06020"/></linearGradient></defs>
+  <rect x="434" y="606" width="54" height="54" rx="7" fill="url(#g213)" stroke="#555" stroke-width="1.5"/>
   <rect x="436" y="608" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
-  <text x="461.0" y="638.3333333333334" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">B1</text>
+  <text x="461.0" y="638.3333333333334" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">B2</text>
   <rect x="495" y="609" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g215" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e08030"/><stop offset="100%" stop-color="#c06020"/></linearGradient></defs>
-  <rect x="493" y="606" width="54" height="54" rx="7" fill="url(#g215)" stroke="#555" stroke-width="1.5"/>
+  <defs><linearGradient id="g214" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e08030"/><stop offset="100%" stop-color="#c06020"/></linearGradient></defs>
+  <rect x="493" y="606" width="54" height="54" rx="7" fill="url(#g214)" stroke="#555" stroke-width="1.5"/>
   <rect x="495" y="608" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
-  <text x="520.0" y="638.3333333333334" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">B3</text>
+  <text x="520.0" y="638.3333333333334" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">B1</text>
+  <rect x="554" y="609" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
+  <defs><linearGradient id="g215" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e08030"/><stop offset="100%" stop-color="#c06020"/></linearGradient></defs>
+  <rect x="552" y="606" width="54" height="54" rx="7" fill="url(#g215)" stroke="#555" stroke-width="1.5"/>
+  <rect x="554" y="608" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
+  <text x="579.0" y="638.3333333333334" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">B3</text>
 <rect x="831" y="371" width="767" height="315" rx="10" fill="#383838" stroke="#ec4899" stroke-width="1.5" opacity="0.9"/>
 <text x="1214.5" y="393" text-anchor="middle" font-size="15" font-weight="700" fill="#ec4899">Media</text>
   <rect x="904" y="408" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
@@ -1247,36 +1247,36 @@
   <rect x="1463" y="539" width="54" height="54" rx="7" fill="url(#g245)" stroke="#555" stroke-width="1.5"/>
   <rect x="1465" y="541" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
   <text x="1490.0" y="571.3333333333334" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">BT3</text>
-  <rect x="963" y="609" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g246" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#222"/><stop offset="100%" stop-color="#222"/></linearGradient></defs>
-  <rect x="961" y="606" width="54" height="54" rx="7" fill="url(#g246)" stroke="#555" stroke-width="1.5"/>
-  <rect x="963" y="608" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
-  <text x="988.0" y="638.3333333333334" text-anchor="middle" font-size="16" fill="#555" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">·</text>
   <rect x="1022" y="609" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g247" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#222"/><stop offset="100%" stop-color="#222"/></linearGradient></defs>
-  <rect x="1020" y="606" width="54" height="54" rx="7" fill="url(#g247)" stroke="#555" stroke-width="1.5"/>
+  <defs><linearGradient id="g246" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#222"/><stop offset="100%" stop-color="#222"/></linearGradient></defs>
+  <rect x="1020" y="606" width="54" height="54" rx="7" fill="url(#g246)" stroke="#555" stroke-width="1.5"/>
   <rect x="1022" y="608" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
   <text x="1047.0" y="638.3333333333334" text-anchor="middle" font-size="16" fill="#555" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">·</text>
   <rect x="1081" y="609" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g248" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#222"/><stop offset="100%" stop-color="#222"/></linearGradient></defs>
-  <rect x="1079" y="606" width="54" height="54" rx="7" fill="url(#g248)" stroke="#555" stroke-width="1.5"/>
+  <defs><linearGradient id="g247" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#222"/><stop offset="100%" stop-color="#222"/></linearGradient></defs>
+  <rect x="1079" y="606" width="54" height="54" rx="7" fill="url(#g247)" stroke="#555" stroke-width="1.5"/>
   <rect x="1081" y="608" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
   <text x="1106.0" y="638.3333333333334" text-anchor="middle" font-size="16" fill="#555" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">·</text>
   <rect x="1140" y="609" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g249" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#d4a0c0"/><stop offset="100%" stop-color="#b08090"/></linearGradient></defs>
-  <rect x="1138" y="606" width="54" height="54" rx="7" fill="url(#g249)" stroke="#555" stroke-width="1.5"/>
+  <defs><linearGradient id="g248" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#222"/><stop offset="100%" stop-color="#222"/></linearGradient></defs>
+  <rect x="1138" y="606" width="54" height="54" rx="7" fill="url(#g248)" stroke="#555" stroke-width="1.5"/>
   <rect x="1140" y="608" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
-  <text x="1165.0" y="638.3333333333334" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">Stp</text>
+  <text x="1165.0" y="638.3333333333334" text-anchor="middle" font-size="16" fill="#555" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">·</text>
   <rect x="1229" y="609" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g250" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#d4a0c0"/><stop offset="100%" stop-color="#b08090"/></linearGradient></defs>
-  <rect x="1227" y="606" width="54" height="54" rx="7" fill="url(#g250)" stroke="#555" stroke-width="1.5"/>
+  <defs><linearGradient id="g249" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#d4a0c0"/><stop offset="100%" stop-color="#b08090"/></linearGradient></defs>
+  <rect x="1227" y="606" width="54" height="54" rx="7" fill="url(#g249)" stroke="#555" stroke-width="1.5"/>
   <rect x="1229" y="608" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
-  <text x="1254.0" y="638.3333333333334" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">PP</text>
+  <text x="1254.0" y="638.3333333333334" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">Stp</text>
   <rect x="1288" y="609" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g251" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#d4a0c0"/><stop offset="100%" stop-color="#b08090"/></linearGradient></defs>
-  <rect x="1286" y="606" width="54" height="54" rx="7" fill="url(#g251)" stroke="#555" stroke-width="1.5"/>
+  <defs><linearGradient id="g250" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#d4a0c0"/><stop offset="100%" stop-color="#b08090"/></linearGradient></defs>
+  <rect x="1286" y="606" width="54" height="54" rx="7" fill="url(#g250)" stroke="#555" stroke-width="1.5"/>
   <rect x="1288" y="608" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
-  <text x="1313.0" y="638.3333333333334" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">Mut</text>
+  <text x="1313.0" y="638.3333333333334" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">PP</text>
+  <rect x="1347" y="609" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
+  <defs><linearGradient id="g251" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#d4a0c0"/><stop offset="100%" stop-color="#b08090"/></linearGradient></defs>
+  <rect x="1345" y="606" width="54" height="54" rx="7" fill="url(#g251)" stroke="#555" stroke-width="1.5"/>
+  <rect x="1347" y="608" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
+  <text x="1372.0" y="638.3333333333334" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">Mut</text>
 <rect x="1624" y="371" width="767" height="315" rx="10" fill="#383838" stroke="#06b6d4" stroke-width="1.5" opacity="0.9"/>
 <text x="2007.5" y="393" text-anchor="middle" font-size="15" font-weight="700" fill="#06b6d4">Num</text>
   <rect x="1697" y="408" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
@@ -1429,36 +1429,36 @@
   <rect x="2256" y="539" width="54" height="54" rx="7" fill="url(#g281)" stroke="#555" stroke-width="1.5"/>
   <rect x="2258" y="541" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
   <text x="2283.0" y="571.3333333333334" text-anchor="middle" font-size="16" fill="#555" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">·</text>
-  <rect x="1756" y="609" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g282" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#b8860b"/><stop offset="100%" stop-color="#a07800"/></linearGradient></defs>
-  <rect x="1754" y="606" width="54" height="54" rx="7" fill="url(#g282)" stroke="#555" stroke-width="1.5"/>
-  <rect x="1756" y="608" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
-  <text x="1781.0" y="638.3333333333334" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">.</text>
   <rect x="1815" y="609" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g283" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#b8860b"/><stop offset="100%" stop-color="#a07800"/></linearGradient></defs>
-  <rect x="1813" y="606" width="54" height="54" rx="7" fill="url(#g283)" stroke="#555" stroke-width="1.5"/>
+  <defs><linearGradient id="g282" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#b8860b"/><stop offset="100%" stop-color="#a07800"/></linearGradient></defs>
+  <rect x="1813" y="606" width="54" height="54" rx="7" fill="url(#g282)" stroke="#555" stroke-width="1.5"/>
   <rect x="1815" y="608" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
-  <text x="1840.0" y="638.3333333333334" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">0</text>
+  <text x="1840.0" y="638.3333333333334" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">.</text>
   <rect x="1874" y="609" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g284" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#b8860b"/><stop offset="100%" stop-color="#a07800"/></linearGradient></defs>
-  <rect x="1872" y="606" width="54" height="54" rx="7" fill="url(#g284)" stroke="#555" stroke-width="1.5"/>
+  <defs><linearGradient id="g283" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#b8860b"/><stop offset="100%" stop-color="#a07800"/></linearGradient></defs>
+  <rect x="1872" y="606" width="54" height="54" rx="7" fill="url(#g283)" stroke="#555" stroke-width="1.5"/>
   <rect x="1874" y="608" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
-  <text x="1899.0" y="638.3333333333334" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">-</text>
+  <text x="1899.0" y="638.3333333333334" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">0</text>
   <rect x="1933" y="609" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g285" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#222"/><stop offset="100%" stop-color="#222"/></linearGradient></defs>
-  <rect x="1931" y="606" width="54" height="54" rx="7" fill="url(#g285)" stroke="#555" stroke-width="1.5"/>
+  <defs><linearGradient id="g284" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#b8860b"/><stop offset="100%" stop-color="#a07800"/></linearGradient></defs>
+  <rect x="1931" y="606" width="54" height="54" rx="7" fill="url(#g284)" stroke="#555" stroke-width="1.5"/>
   <rect x="1933" y="608" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
-  <text x="1958.0" y="638.3333333333334" text-anchor="middle" font-size="16" fill="#555" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">·</text>
+  <text x="1958.0" y="638.3333333333334" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">-</text>
   <rect x="2022" y="609" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g286" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#222"/><stop offset="100%" stop-color="#222"/></linearGradient></defs>
-  <rect x="2020" y="606" width="54" height="54" rx="7" fill="url(#g286)" stroke="#555" stroke-width="1.5"/>
+  <defs><linearGradient id="g285" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#222"/><stop offset="100%" stop-color="#222"/></linearGradient></defs>
+  <rect x="2020" y="606" width="54" height="54" rx="7" fill="url(#g285)" stroke="#555" stroke-width="1.5"/>
   <rect x="2022" y="608" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
   <text x="2047.0" y="638.3333333333334" text-anchor="middle" font-size="16" fill="#555" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">·</text>
   <rect x="2081" y="609" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g287" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#222"/><stop offset="100%" stop-color="#222"/></linearGradient></defs>
-  <rect x="2079" y="606" width="54" height="54" rx="7" fill="url(#g287)" stroke="#555" stroke-width="1.5"/>
+  <defs><linearGradient id="g286" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#222"/><stop offset="100%" stop-color="#222"/></linearGradient></defs>
+  <rect x="2079" y="606" width="54" height="54" rx="7" fill="url(#g286)" stroke="#555" stroke-width="1.5"/>
   <rect x="2081" y="608" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
   <text x="2106.0" y="638.3333333333334" text-anchor="middle" font-size="16" fill="#555" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">·</text>
+  <rect x="2140" y="609" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
+  <defs><linearGradient id="g287" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#222"/><stop offset="100%" stop-color="#222"/></linearGradient></defs>
+  <rect x="2138" y="606" width="54" height="54" rx="7" fill="url(#g287)" stroke="#555" stroke-width="1.5"/>
+  <rect x="2140" y="608" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
+  <text x="2165.0" y="638.3333333333334" text-anchor="middle" font-size="16" fill="#555" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">·</text>
 <rect x="2417" y="371" width="767" height="315" rx="10" fill="#383838" stroke="#8b5cf6" stroke-width="1.5" opacity="0.9"/>
 <text x="2800.5" y="393" text-anchor="middle" font-size="15" font-weight="700" fill="#8b5cf6">Sym</text>
   <rect x="2490" y="408" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
@@ -1611,36 +1611,36 @@
   <rect x="3049" y="539" width="54" height="54" rx="7" fill="url(#g317)" stroke="#555" stroke-width="1.5"/>
   <rect x="3051" y="541" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
   <text x="3076.0" y="571.3333333333334" text-anchor="middle" font-size="16" fill="#555" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">·</text>
-  <rect x="2549" y="609" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g318" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#c44e52"/><stop offset="100%" stop-color="#a03e42"/></linearGradient></defs>
-  <rect x="2547" y="606" width="54" height="54" rx="7" fill="url(#g318)" stroke="#555" stroke-width="1.5"/>
-  <rect x="2549" y="608" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
-  <text x="2574.0" y="638.3333333333334" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">(</text>
   <rect x="2608" y="609" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g319" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#c44e52"/><stop offset="100%" stop-color="#a03e42"/></linearGradient></defs>
-  <rect x="2606" y="606" width="54" height="54" rx="7" fill="url(#g319)" stroke="#555" stroke-width="1.5"/>
+  <defs><linearGradient id="g318" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#c44e52"/><stop offset="100%" stop-color="#a03e42"/></linearGradient></defs>
+  <rect x="2606" y="606" width="54" height="54" rx="7" fill="url(#g318)" stroke="#555" stroke-width="1.5"/>
   <rect x="2608" y="608" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
-  <text x="2633.0" y="638.3333333333334" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">)</text>
+  <text x="2633.0" y="638.3333333333334" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">(</text>
   <rect x="2667" y="609" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g320" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#c44e52"/><stop offset="100%" stop-color="#a03e42"/></linearGradient></defs>
-  <rect x="2665" y="606" width="54" height="54" rx="7" fill="url(#g320)" stroke="#555" stroke-width="1.5"/>
+  <defs><linearGradient id="g319" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#c44e52"/><stop offset="100%" stop-color="#a03e42"/></linearGradient></defs>
+  <rect x="2665" y="606" width="54" height="54" rx="7" fill="url(#g319)" stroke="#555" stroke-width="1.5"/>
   <rect x="2667" y="608" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
-  <text x="2692.0" y="638.3333333333334" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">_</text>
+  <text x="2692.0" y="638.3333333333334" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">)</text>
   <rect x="2726" y="609" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g321" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#222"/><stop offset="100%" stop-color="#222"/></linearGradient></defs>
-  <rect x="2724" y="606" width="54" height="54" rx="7" fill="url(#g321)" stroke="#555" stroke-width="1.5"/>
+  <defs><linearGradient id="g320" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#c44e52"/><stop offset="100%" stop-color="#a03e42"/></linearGradient></defs>
+  <rect x="2724" y="606" width="54" height="54" rx="7" fill="url(#g320)" stroke="#555" stroke-width="1.5"/>
   <rect x="2726" y="608" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
-  <text x="2751.0" y="638.3333333333334" text-anchor="middle" font-size="16" fill="#555" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">·</text>
+  <text x="2751.0" y="638.3333333333334" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">_</text>
   <rect x="2815" y="609" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g322" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#222"/><stop offset="100%" stop-color="#222"/></linearGradient></defs>
-  <rect x="2813" y="606" width="54" height="54" rx="7" fill="url(#g322)" stroke="#555" stroke-width="1.5"/>
+  <defs><linearGradient id="g321" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#222"/><stop offset="100%" stop-color="#222"/></linearGradient></defs>
+  <rect x="2813" y="606" width="54" height="54" rx="7" fill="url(#g321)" stroke="#555" stroke-width="1.5"/>
   <rect x="2815" y="608" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
   <text x="2840.0" y="638.3333333333334" text-anchor="middle" font-size="16" fill="#555" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">·</text>
   <rect x="2874" y="609" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g323" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#222"/><stop offset="100%" stop-color="#222"/></linearGradient></defs>
-  <rect x="2872" y="606" width="54" height="54" rx="7" fill="url(#g323)" stroke="#555" stroke-width="1.5"/>
+  <defs><linearGradient id="g322" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#222"/><stop offset="100%" stop-color="#222"/></linearGradient></defs>
+  <rect x="2872" y="606" width="54" height="54" rx="7" fill="url(#g322)" stroke="#555" stroke-width="1.5"/>
   <rect x="2874" y="608" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
   <text x="2899.0" y="638.3333333333334" text-anchor="middle" font-size="16" fill="#555" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">·</text>
+  <rect x="2933" y="609" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
+  <defs><linearGradient id="g323" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#222"/><stop offset="100%" stop-color="#222"/></linearGradient></defs>
+  <rect x="2931" y="606" width="54" height="54" rx="7" fill="url(#g323)" stroke="#555" stroke-width="1.5"/>
+  <rect x="2933" y="608" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
+  <text x="2958.0" y="638.3333333333334" text-anchor="middle" font-size="16" fill="#555" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">·</text>
 <rect x="3210" y="371" width="767" height="315" rx="10" fill="#383838" stroke="#9ca3af" stroke-width="1.5" opacity="0.9"/>
 <text x="3593.5" y="393" text-anchor="middle" font-size="15" font-weight="700" fill="#9ca3af">Fun</text>
   <rect x="3283" y="408" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
@@ -1793,35 +1793,35 @@
   <rect x="3842" y="539" width="54" height="54" rx="7" fill="url(#g353)" stroke="#555" stroke-width="1.5"/>
   <rect x="3844" y="541" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
   <text x="3869.0" y="571.3333333333334" text-anchor="middle" font-size="16" fill="#555" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">·</text>
-  <rect x="3342" y="609" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g354" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#8c8c8c"/><stop offset="100%" stop-color="#6c6c6c"/></linearGradient></defs>
-  <rect x="3340" y="606" width="54" height="54" rx="7" fill="url(#g354)" stroke="#555" stroke-width="1.5"/>
-  <rect x="3342" y="608" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
-  <text x="3367.0" y="638.3333333333334" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">App</text>
   <rect x="3401" y="609" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g355" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3c3c3c"/><stop offset="100%" stop-color="#2c2c2c"/></linearGradient></defs>
-  <rect x="3399" y="606" width="54" height="54" rx="7" fill="url(#g355)" stroke="#555" stroke-width="1.5"/>
+  <defs><linearGradient id="g354" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#8c8c8c"/><stop offset="100%" stop-color="#6c6c6c"/></linearGradient></defs>
+  <rect x="3399" y="606" width="54" height="54" rx="7" fill="url(#g354)" stroke="#555" stroke-width="1.5"/>
   <rect x="3401" y="608" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
-  <text x="3426.0" y="638.3333333333334" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">Sp</text>
+  <text x="3426.0" y="638.3333333333334" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">App</text>
   <rect x="3460" y="609" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g356" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3c3c3c"/><stop offset="100%" stop-color="#2c2c2c"/></linearGradient></defs>
-  <rect x="3458" y="606" width="54" height="54" rx="7" fill="url(#g356)" stroke="#555" stroke-width="1.5"/>
+  <defs><linearGradient id="g355" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3c3c3c"/><stop offset="100%" stop-color="#2c2c2c"/></linearGradient></defs>
+  <rect x="3458" y="606" width="54" height="54" rx="7" fill="url(#g355)" stroke="#555" stroke-width="1.5"/>
   <rect x="3460" y="608" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
-  <text x="3485.0" y="638.3333333333334" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">Tab</text>
+  <text x="3485.0" y="638.3333333333334" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">Sp</text>
   <rect x="3519" y="609" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g357" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#222"/><stop offset="100%" stop-color="#222"/></linearGradient></defs>
-  <rect x="3517" y="606" width="54" height="54" rx="7" fill="url(#g357)" stroke="#555" stroke-width="1.5"/>
+  <defs><linearGradient id="g356" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3c3c3c"/><stop offset="100%" stop-color="#2c2c2c"/></linearGradient></defs>
+  <rect x="3517" y="606" width="54" height="54" rx="7" fill="url(#g356)" stroke="#555" stroke-width="1.5"/>
   <rect x="3519" y="608" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
-  <text x="3544.0" y="638.3333333333334" text-anchor="middle" font-size="16" fill="#555" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">·</text>
+  <text x="3544.0" y="638.3333333333334" text-anchor="middle" font-size="16" fill="#e8e8e8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">Tab</text>
   <rect x="3608" y="609" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g358" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#222"/><stop offset="100%" stop-color="#222"/></linearGradient></defs>
-  <rect x="3606" y="606" width="54" height="54" rx="7" fill="url(#g358)" stroke="#555" stroke-width="1.5"/>
+  <defs><linearGradient id="g357" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#222"/><stop offset="100%" stop-color="#222"/></linearGradient></defs>
+  <rect x="3606" y="606" width="54" height="54" rx="7" fill="url(#g357)" stroke="#555" stroke-width="1.5"/>
   <rect x="3608" y="608" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
   <text x="3633.0" y="638.3333333333334" text-anchor="middle" font-size="16" fill="#555" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">·</text>
   <rect x="3667" y="609" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
-  <defs><linearGradient id="g359" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#222"/><stop offset="100%" stop-color="#222"/></linearGradient></defs>
-  <rect x="3665" y="606" width="54" height="54" rx="7" fill="url(#g359)" stroke="#555" stroke-width="1.5"/>
+  <defs><linearGradient id="g358" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#222"/><stop offset="100%" stop-color="#222"/></linearGradient></defs>
+  <rect x="3665" y="606" width="54" height="54" rx="7" fill="url(#g358)" stroke="#555" stroke-width="1.5"/>
   <rect x="3667" y="608" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
   <text x="3692.0" y="638.3333333333334" text-anchor="middle" font-size="16" fill="#555" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">·</text>
+  <rect x="3726" y="609" width="54" height="54" rx="7" fill="#000" opacity="0.4"/>
+  <defs><linearGradient id="g359" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#222"/><stop offset="100%" stop-color="#222"/></linearGradient></defs>
+  <rect x="3724" y="606" width="54" height="54" rx="7" fill="url(#g359)" stroke="#555" stroke-width="1.5"/>
+  <rect x="3726" y="608" width="50" height="25.0" rx="5" fill="#fff" opacity="0.08"/>
+  <text x="3751.0" y="638.3333333333334" text-anchor="middle" font-size="16" fill="#555" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600">·</text>
 <text x="50" y="805" font-size="10" fill="#888">◆ hold-preferred  ·  key/mod = tap:key hold:mod  ·  key/layer = tap:key hold:layer  ·  blue=alpha  purple=mod  green=layer  gold=num  red=sym  gray=fun  orange=mouse  pink=media</text>
 </svg>
