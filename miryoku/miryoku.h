@@ -48,3 +48,9 @@
   #define U_HML(MOD, TAP) U_MT(MOD, TAP)
   #define U_HMR(MOD, TAP) U_MT(MOD, TAP)
 #endif
+
+#if defined (MIRYOKU_KLUDGE_TAPDELAY)
+  #define U_LT_FLOW(LAYER, TAP) U_LT(LAYER, TAP)
+#else
+  #define U_LT_FLOW(LAYER, TAP) &u_lt_flow LAYER TAP
+#endif
