@@ -40,3 +40,11 @@
 #else
   #include "miryoku_behaviors.h"
 #endif
+
+#if defined (MIRYOKU_HRM_POSITIONS_LEFT) && defined (MIRYOKU_HRM_POSITIONS_RIGHT) && !defined (MIRYOKU_KLUDGE_TAPDELAY)
+  #define U_HML(MOD, TAP) &hml MOD TAP
+  #define U_HMR(MOD, TAP) &hmr MOD TAP
+#else
+  #define U_HML(MOD, TAP) U_MT(MOD, TAP)
+  #define U_HMR(MOD, TAP) U_MT(MOD, TAP)
+#endif
